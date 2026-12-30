@@ -1,11 +1,11 @@
 cv:
   name: Tianda Sun
-  label: PhD Candidate in Computer Science
+  label: PhD Candidate in Computer Science (viva passed with minor corrections)
   email: tianda.sun@york.ac.uk
   location: York, United Kingdom
   website: https://tiandasun.github.io/
   image: ""
-  summary: "Final-year Computer Science PhD working on LLM reasoning and agentic tool use, with research in evaluation, RL post-training, and mechanistic interpretability. Two first-author papers published at EMNLP 2026: Main Conference and Findings; a third accepted to Findings of EACL 2027."
+  summary: "Computer Science PhD candidate (viva passed with minor corrections) working on LLM reasoning and agentic tool use, with research in evaluation, RL post-training, and mechanistic interpretability. Two first-author papers published at EMNLP 2026: Main Conference and Findings; a third accepted to Findings of EACL 2027."
 
   social_networks:
     - network: LinkedIn
@@ -25,6 +25,7 @@ cv:
         start_date: 2022-09
         end_date: present
         highlights:
+          - "Viva passed with minor corrections on 18 December 2026; formal degree conferral pending."
           - "Thesis: Knowledge Graph-Guided Reasoning in Large Language Models: Towards Interpretable Question Answering"
           - "Supervisor: Dr. Dimitar Kazakov"
 

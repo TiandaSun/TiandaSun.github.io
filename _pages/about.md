@@ -28,7 +28,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a final-year PhD candidate in Computer Science at the [University of York](https://www.york.ac.uk/), supervised by [Dr. Dimitar Kazakov](https://www.cs.york.ac.uk/people/kazakov). I study **LLM reasoning and agentic tool use**, with research in **evaluation, RL post-training, and mechanistic interpretability**.
+I am a PhD candidate in Computer Science at the [University of York](https://www.york.ac.uk/), supervised by [Dr. Dimitar Kazakov](https://www.cs.york.ac.uk/people/kazakov). I **passed my viva with minor corrections on 18 December 2026**; formal degree conferral is pending. I study **LLM reasoning and agentic tool use**, with research in **evaluation, RL post-training, and mechanistic interpretability**.
 
 My two representative papers are **[Peak-Then-Collapse](https://aclanthology.org/2026.emnlp-main.443/)**, published in the **EMNLP 2026 Main Conference**, and **[KinshipQA](https://aclanthology.org/2026.findings-emnlp.274/)**, published in **Findings of EMNLP 2026**. The first investigates GRPO training collapse and interface feedback in knowledge-graph tool use. The second provides a procedurally generated benchmark across seven kinship systems and up to six reasoning hops, with controlled evaluation of cultural-rule application.
 
