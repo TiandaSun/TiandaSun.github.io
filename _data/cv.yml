@@ -5,7 +5,7 @@ cv:
   location: York, United Kingdom
   website: https://tiandasun.github.io/
   image: ""
-  summary: "Final-year Computer Science PhD working on LLM reasoning and agentic tool use, with research in evaluation, RL post-training, and mechanistic interpretability. Two first-author papers published at EMNLP 2026: Main Conference and Findings."
+  summary: "Final-year Computer Science PhD working on LLM reasoning and agentic tool use, with research in evaluation, RL post-training, and mechanistic interpretability. Two first-author papers published at EMNLP 2026: Main Conference and Findings; a third accepted to Findings of EACL 2027."
 
   social_networks:
     - network: LinkedIn
@@ -109,11 +109,13 @@ cv:
         publisher: "IEEE International Biomedical Instrumentation and Technology Conference (IBIOMED)"
         summary: "Nunung Nurul Qomariyah, Tianda Sun, Dimitar Kazakov"
 
-    Preprints and Manuscripts Under Review:
+    Accepted Conference Papers:
       - bullet: >-
           **[Tool-Call Dependency Structure is Linearly Decodable in LLM Agent Residual Streams](https://arxiv.org/abs/2605.25310)** — Tianda Sun and Dimitar Kazakov (2026).
-          Public arXiv preprint; **under review**. Linear probing and activation patching of tool-call dependency representations.
+          **Accepted to Findings of EACL 2027**; available as an arXiv preprint. Linear probing and activation patching of tool-call dependency representations.
           [Code](https://github.com/TiandaSun/toolcall-dependency-probe).
+
+    Preprints and Manuscripts Under Review:
       - bullet: >-
           **[From Target Selection to Condition Reuse: Auditing Residual Interventions in Tool-Use Models](https://arxiv.org/abs/2610.31686)** — Tianda Sun and Dimitar Kazakov (2026).
           Public arXiv preprint ([arXiv:2610.31686](https://arxiv.org/abs/2610.31686)); **under review**. Controlled evaluation of residual interventions in Qwen3.5-27B across 32 fresh worlds.
